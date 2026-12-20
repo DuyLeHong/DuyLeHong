@@ -13,6 +13,10 @@ MSc in IT (Hanoi University of Science and Technology). I teach web, mobile and 
   - Guides: [remove the background from a photo](https://removebg-ai.app/blog/remove-background-from-photo-guide/) · [transparent PNG on phone](https://removebg-ai.app/blog/transparent-png-on-phone/) · [passport photo with white background](https://removebg-ai.app/blog/passport-photo-white-background/) · [cut out hair and fur](https://removebg-ai.app/blog/cut-out-hair-and-fur/) · [product photos with white background](https://removebg-ai.app/blog/product-photos-white-background/)
   - [Video: iPhone](https://youtu.be/pVNEcx7BJ5E) · [Video: Android](https://youtu.be/Htod21xU4bc) · [Project page](https://github.com/DuyLeHong/removebg-ai)
   - Elsewhere: [Project page](https://duylehong.github.io/removebg-ai/) · [BG Eraser AI blog](https://bg-eraser-ai-guides.blogspot.com/) · [Gist: remove image backgrounds in the browser with onnxruntime-web](https://gist.github.com/DuyLeHong/c4ee9ede1a01c373af9cb1d36dded904)
+- **[Kunai Dojo: Ninja Knife Throw](https://kunai-dojo.pages.dev/)**: a one-tap ninja knife throwing game for iPhone and iPad. 100 levels across 10 zones of old Japan, 10 samurai bosses, 50 kunai and shuriken, endless Dojo Challenge with a Game Center leaderboard. Works offline, 30 languages, rated 9+.
+  - Get it: [App Store](https://apps.apple.com/app/id1367840932) ("Kunai Dojo: Ninja Knife Throw") · [Play Hard Trials in your browser](https://kunai-dojo.pages.dev/play/) (5 hard levels, Oni Shogun boss, endless mode)
+  - Trailers: [English](https://www.youtube.com/shorts/vsPxgCH75W8) · [中文](https://www.youtube.com/shorts/E4_Lnr4b9jQ) · [日本語](https://www.youtube.com/shorts/kPeGL1N8nGg) · [Español](https://www.youtube.com/shorts/axuRcLRmuPU) · [Português](https://www.youtube.com/shorts/tMLDjel7liA) · [한국어](https://www.youtube.com/shorts/MbQuc4ohDP0)
+  - Elsewhere: [Project page](https://duylehong.github.io/kunai-dojo/) · [GitHub repo](https://github.com/DuyLeHong/kunai-dojo)
 
 #### Teaching
 Flutter, Android, web and AI course examples are in my public repositories.
