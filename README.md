@@ -12,6 +12,7 @@ MSc in IT (Hanoi University of Science and Technology). I teach web, mobile and 
   - Get it: [App Store](https://apps.apple.com/app/id1415773887) ("Background Eraser & Remover AI") · [Google Play](https://play.google.com/store/apps/details?id=com.hdpsolution.changebackground2025) ("Remove BG: Background Eraser") · [Remove background online](https://removebg-ai.app/tool/) (runs in your browser)
   - Guides: [remove the background from a photo](https://removebg-ai.app/blog/remove-background-from-photo-guide/) · [transparent PNG on phone](https://removebg-ai.app/blog/transparent-png-on-phone/) · [passport photo with white background](https://removebg-ai.app/blog/passport-photo-white-background/) · [cut out hair and fur](https://removebg-ai.app/blog/cut-out-hair-and-fur/) · [product photos with white background](https://removebg-ai.app/blog/product-photos-white-background/)
   - [Video: iPhone](https://youtu.be/pVNEcx7BJ5E) · [Video: Android](https://youtu.be/Htod21xU4bc) · [Project page](https://github.com/DuyLeHong/removebg-ai)
+  - Elsewhere: [BG Eraser AI blog](https://bg-eraser-ai-guides.blogspot.com/) · [Gist: remove image backgrounds in the browser with onnxruntime-web](https://gist.github.com/DuyLeHong/c4ee9ede1a01c373af9cb1d36dded904)
 
 #### Teaching
 Flutter, Android, web and AI course examples are in my public repositories.
